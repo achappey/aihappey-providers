@@ -134,6 +134,10 @@
       "sha256": "82399ce93e813c5fd0e795a448de4c36ec4c8d29212761a88b97bbfe9d4593fa"
     },
     {
+      "file": "models/providers/byteit.json",
+      "sha256": "2442c8498dd1b77a7893585d551fb9ebd58f5270a32e14ac759a23c860e2061b"
+    },
+    {
       "file": "models/providers/bytez.json",
       "sha256": "eacf51fd1bfb6f516a0966d69f70fb09c85569902ae2289bbb4d4e8b318e6cec"
     },
@@ -1095,7 +1099,7 @@
     },
     {
       "file": "pricing/providers/google.json",
-      "sha256": "d97361c21af4e58d89720413714123d50f5136d22fdc17ba653d889fdef813be"
+      "sha256": "0c91b9aa65c5dc2ac7c733b6da061f9672ba74236f57a7ecac0612445faf26c3"
     },
     {
       "file": "pricing/providers/google/batch.json",
@@ -1646,6 +1650,10 @@
       "sha256": "c10e084122963b2746119542102889657e3dbe6a9d90b36e0ead260cc7925430"
     },
     {
+      "file": "providers/boundless.json",
+      "sha256": "91431493f0c072ac36a5e6a2fccbfaf313f843b0e4354f7d0322973013b3773d"
+    },
+    {
       "file": "providers/brainiall.json",
       "sha256": "eba526009573ef11483e274e1d9016f9ab84e0427767ca1db0c88c84c437c2c2"
     },
@@ -1664,6 +1672,10 @@
     {
       "file": "providers/buildprint.json",
       "sha256": "a7c784aff1e068f32ce08a355588241bfb4297302a6b7db6528bfbf7a3bef6bc"
+    },
+    {
+      "file": "providers/byteit.json",
+      "sha256": "c6e9a15cabd1999da01580ff1b170626bcbc26816182b86c804da8cb4dc2b2ab"
     },
     {
       "file": "providers/byteplus.json",
@@ -1923,7 +1935,7 @@
     },
     {
       "file": "providers/deepdub.json",
-      "sha256": "1a517cc4f0837602189c09f788c7a740fae8409a7d8fdd7b03739bbb75733cae"
+      "sha256": "60b06341a072fabab0e74e7598d50d0f5e478d46871f9e26dc42eb3b36805bbc"
     },
     {
       "file": "providers/deepgram.json",
@@ -2371,7 +2383,7 @@
     },
     {
       "file": "providers/index.json",
-      "sha256": "3f56b3dc460dd56cfa284c3a244fdfbd9b28b2229f720cdbfc645ec3fa24a4bf"
+      "sha256": "3f84949a66c692d575b019aab095673f870f3b70a13110363ddc3ec3d5fe1bb6"
     },
     {
       "file": "providers/infer.json",

@@ -11,6 +11,7 @@ using AIHappey.Core.Providers.CreeksideCompute;
 using AIHappey.Core.Providers.Codebase;
 using AIHappey.Core.Providers.AbacusAI;
 using AIHappey.Core.Providers.BespokeLabs;
+using AIHappey.Core.Providers.Boundless;
 using AIHappey.Core.Providers.Blade;
 using AIHappey.Core.Providers.SurplusIntelligence;
 using AIHappey.Core.Providers.Alibaba;
@@ -306,6 +307,7 @@ using AIHappey.Core.Providers.PayPerQ;
 using AIHappey.Core.Providers.Swarms;
 using AIHappey.Core.Providers.DocsRouter;
 using AIHappey.Core.Providers.OCRSkill;
+using AIHappey.Core.Providers.ByteIT;
 using AIHappey.Core.Providers.Zoom;
 using AIHappey.Core.Providers.Nexusify;
 using AIHappey.Core.Providers.LitAI;
@@ -750,6 +752,7 @@ public static class ServiceExtensions
         services.AddScoped<IModelProvider, GuidaiProvider>();
         services.AddScoped<IModelProvider, MachineFiProvider>();
         services.AddScoped<IModelProvider, BespokeLabsProvider>();
+        services.AddScoped<IModelProvider, BoundlessProvider>();
         services.AddScoped<IModelProvider, BladeProvider>();
         services.AddScoped<ISkillProvider, GrooveDevProvider>();
 
@@ -1038,6 +1041,7 @@ public static class ServiceExtensions
         services.AddScoped<IModelProvider, SwarmsProvider>();
         services.AddScoped<IModelProvider, DocsRouterProvider>();
         services.AddScoped<IModelProvider, OCRSkillProvider>();
+        services.AddScoped<IModelProvider, ByteITProvider>();
         services.AddScoped<IModelProvider, ZoomProvider>();
         services.AddScoped<IModelProvider, SerenityEdgeProvider>();
         services.AddScoped<IModelProvider, AgentSkyProvider>();
