@@ -19,7 +19,7 @@
     <PackageReference Include="Microsoft.CognitiveServices.Speech" Version="1.53.1" />
     <PackageReference Include="Mistral.SDK" Version="2.3.1" />
     <PackageReference Include="ModelContextProtocol" Version="2.4.0" />
-    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.23.0" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.25.0" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="../../../aihappey-interactions/AIHappey.Interactions.csproj" />
